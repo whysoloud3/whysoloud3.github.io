@@ -1,2 +1,5 @@
-# whysoloud3 bio
-self-coded info about me
+# ксобер
+
+привет! я whysoloud3, но можно просто ксобер. здесь немного обо мне и моих проектах.
+
+[открыть сайт](https://whysoloud3.github.io/)
